@@ -1,18 +1,18 @@
 {
-  "version": "0.38.1",
+  "version": "0.38.2",
   "description": "Open-source .NET language server with C# and F# intelligence",
   "homepage": "https://github.com/Nimblesite/SharpLsp",
   "license": "MIT",
   "notes": "SharpLsp needs the .NET 10 SDK on PATH. The C# and F# sidecars are framework-dependent, and only the VS Code extension acquires the SDK for you.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.1/sharplsp-win32-x64.zip",
-      "hash": "9886e165006ed94054950c3249c038fa1039ca30324b6215d16a806b0eb1791f",
+      "url": "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.2/sharplsp-win32-x64.zip",
+      "hash": "a04e5f2a72266ca42208774d504b6a3ca98913a0006398a0885db6aade5e0a5b",
       "extract_dir": "sharplsp-win32-x64"
     },
     "arm64": {
-      "url": "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.1/sharplsp-win32-arm64.zip",
-      "hash": "c1b4637e10d9e8722df2f43b9165fb0a6d7837bdd0bc95017adece5816607184",
+      "url": "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.2/sharplsp-win32-arm64.zip",
+      "hash": "f2c52d9b770110877ffc2cc75313896a124309185be736ebda9d57d8c05e9fd0",
       "extract_dir": "sharplsp-win32-arm64"
     }
   },
