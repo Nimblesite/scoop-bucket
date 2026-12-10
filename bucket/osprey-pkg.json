@@ -1,13 +1,13 @@
 {
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Osprey package manager client",
   "homepage": "https://packages.ospreylang.dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Nimblesite/osprey-packages/releases/download/v0.10.1/osprey-pkg-v0.10.1-win32-x64.zip",
-      "hash": "560cf5a119d1393da57a2b196423504af7d77e7b6169cdc940624061d3a9a9c3",
-      "extract_dir": "osprey-pkg-v0.10.1-win32-x64"
+      "url": "https://github.com/Nimblesite/osprey-packages/releases/download/v0.10.2/osprey-pkg-v0.10.2-win32-x64.zip",
+      "hash": "82ce7b4d86ea704e7ca3d544663b9cd8878bdfb0407b3f561d7862cd9acec1ea",
+      "extract_dir": "osprey-pkg-v0.10.2-win32-x64"
     }
   },
   "bin": [
