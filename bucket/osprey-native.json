@@ -1,5 +1,5 @@
 {
-  "version": "0.10.6",
+  "version": "0.10.7",
   "description": "Build native apps for any device: starts an Osprey Native project, fetches its host and runs it",
   "homepage": "https://nimblesite.github.io/osprey-native/",
   "license": "MIT",
@@ -9,8 +9,8 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Nimblesite/osprey-native/releases/download/v0.10.6/osprey-native-0.10.6-win32-x64.tar.gz",
-      "hash": "a2aece8e2074dba6187c36821e722fc94a5988f7b6e5fac6ddb03f95049b3b3b"
+      "url": "https://github.com/Nimblesite/osprey-native/releases/download/v0.10.7/osprey-native-0.10.7-win32-x64.tar.gz",
+      "hash": "b1f95c8cae09aa7b4803ff30a338d693d990c8ae18f4518f5c284ea6b1e68b30"
     }
   },
   "bin": "osprey-native.exe"
