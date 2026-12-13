@@ -1,17 +1,17 @@
 {
-  "version": "0.40.2",
+  "version": "0.41.0",
   "description": "Osprey — a functional language with algebraic effects, fibers, and compile-time safety",
   "homepage": "https://ospreylang.dev",
   "license": "MIT",
   "depends": [
     "llvm",
-    "gcc"
+    "mingw"
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Nimblesite/osprey/releases/download/v0.40.2/osprey-0.40.2-win32-x64.tar.gz",
-      "hash": "b1b67dad54388522cd49dd7fdba4bc3e00cc66c1788d8407a3e748471a8d4175",
-      "extract_dir": "osprey-0.40.2-win32-x64"
+      "url": "https://github.com/Nimblesite/osprey/releases/download/v0.41.0/osprey-0.41.0-win32-x64.tar.gz",
+      "hash": "d9c49ceee2fe28228dc552ab462454cfe16ececf1ca7783f1204477845eb2a3a",
+      "extract_dir": "osprey-0.41.0-win32-x64"
     }
   },
   "bin": "osprey.exe",
